@@ -56,6 +56,9 @@ nav a:hover { text-decoration: underline; }
 .intro { max-width: 31rem; color: #e7e3de; font-size: clamp(1rem, 1.3vw, 1.23rem); line-height: 1.6; }
 .film-link { display: inline-flex; align-items: center; gap: .7rem; margin-top: 1.6rem; padding: .66rem 1.12rem; line-height: 1.5; border-radius: .22rem; background: var(--paper); color: #1d202a; font-weight: 600; text-decoration: none; }
 .film-link:hover { background: var(--gold); color: var(--night); }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.4rem; margin-top: 1.6rem; }
+.hero-actions .film-link { margin-top: 0; }
+.trailer-link { padding-block: .55rem; }
 .play { width: 0; height: 0; border: .32rem solid transparent; border-right: 0; border-left: .5rem solid currentColor; }
 
 .places, .trailer { padding-block: clamp(3.2rem, 6vw, 6rem); }

@@ -6,7 +6,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
-const site = path.resolve(__dirname, "..");
+const site = path.resolve(__dirname, "../velvet-sky");
 const source = fs.readFileSync(path.join(site, "gps/location.js"), "utf8");
 const vendor = fs.readFileSync(path.join(site, "gps/vendor/qrcodegen.js"), "utf8");
 
