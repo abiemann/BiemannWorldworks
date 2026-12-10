@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090f16">
-  <meta name="description" content="How Orbital Overkill uses headset input and Meta leaderboard data, what other pilots can see, and how to delete your score or contact Biemann Worldworks.">
+  <meta name="description" content="Which Meta profile, age group, and user ID data Orbital Overkill uses, why it uses them, and how to request deletion.">
   <title>Orbital Overkill privacy policy | Biemann Worldworks</title>
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="policy.css">
@@ -16,27 +16,37 @@
     <nav aria-label="Game navigation"><a href="../">Orbital Overkill</a></nav>
   </header>
   <main id="main">
-    <p class="date">Effective <time datetime="2026-12-07">December 7, 2026</time></p>
+    <p class="date">Effective <time datetime="2026-12-10">December 10, 2026</time></p>
     <h1>Orbital Overkill privacy policy</h1>
     <p>Alexander Biemann publishes Orbital Overkill as Biemann Worldworks in the United States. This policy covers the Quest game, its online high scores, this website, and information you send us for support.</p>
     <nav class="contents" aria-label="Privacy policy sections">
-      <a href="#scores">Online scores</a>
-      <a href="#sharing">Gameplay sharing</a>
+      <a href="#scores">Meta data and leaderboards</a>
       <a href="#deletion">Delete your data</a>
       <a href="#contact">Contact</a>
     </nav>
 
+    <section aria-labelledby="scores">
+      <h2 id="scores">Meta data we receive and use</h2>
+      <p>Orbital Overkill collects and processes information from Meta Horizon through the Meta Platform SDK. We use the following information to check access to the game, determine who can use online scores, display rankings, and handle deletion requests.</p>
+      <p><strong>User Profile.</strong> We read the Meta Horizon display name attached to each leaderboard entry. We use the Meta username if the display name is unavailable. Other players who can view the board can see that name, rank, best score, and wave reached. The game holds the names in session memory for display. If the SDK includes other profile information, such as a profile picture URL, presence, or managed-account details, the game discards those fields.</p>
+      <p><strong>User Age Group.</strong> Meta returns an age category such as child, teen, adult, or unknown. The game uses the broad category to decide whether the signed-in account can use online scores. Teen and adult accounts can use online scores after the access and identity checks succeed. Players with a child account or an unavailable age category can play the single-player game. Their runs are excluded from online scoring. The game uses the category during the eligibility check and discards it afterward. The request is for an age category and does not ask for a date of birth.</p>
+      <p><strong>User ID.</strong> We receive a numeric, app-specific Meta User ID for the signed-in account. We use it to match scores and rankings to the right player, including when multiple people use the same headset. The game also checks whether Meta has granted the account access to the app. For leaderboard reads, the game checks the ID on entries to identify your own rank. For deletion, the Cloudflare-hosted service uses your ID and a one-time verification token from Meta to confirm that the scores belong to you.</p>
+      <p><strong>Scores and storage.</strong> At <strong>Game Over</strong>, the game automatically sends an eligible run’s final score and wave reached to Meta, even if you never open <strong>HI-SCORES</strong>. Meta links those details to your User ID and keeps your best score on the applicable board. Alpha and beta use a shared test board. The release board is separate. The headset stores the best score awaiting upload, its wave, and the associated account and board identifiers so it can retry. It removes the queued upload after a successful submission or confirmed self-service deletion. An entry on Meta’s leaderboard can remain after you close or uninstall the game.</p>
+    </section>
+
+    <section aria-labelledby="deletion">
+      <h2 id="deletion">How to delete your data</h2>
+      <p>Any player, or a parent or guardian acting for a child, can request deletion free of charge.</p>
+      <p><strong>Delete your leaderboard entries in the headset.</strong> Sign in with the Meta account that earned the scores. In the hangar, open <strong>HI-SCORES</strong>, choose <strong>Delete Personal Data</strong>, and confirm <strong>Delete My Scores</strong>. Once deletion is confirmed, your entries on both the test and release leaderboards are removed where they exist. The game also clears pending uploads linked to that account on the headset you are using. Future eligible runs can create a new leaderboard entry.</p>
+      <p>When you confirm deletion, the game sends your app-specific Meta User ID and a one-time verification token to a service hosted by Cloudflare. The service checks the token with Meta, looks up your leaderboard entry IDs, and asks Meta to remove those entries. The service uses these values to complete the request without keeping a separate database of requests or scores.</p>
+      <p><strong>Request deletion by email.</strong> If you no longer have the game, the button is unavailable, or you want to delete support correspondence or other personal data we hold about you, email <a href="mailto:alexbiemannandroidapps@gmail.com?subject=Orbital%20Overkill%20data%20deletion%20request">alexbiemannandroidapps@gmail.com</a> with the subject “Orbital Overkill data deletion request.” Tell us what you want deleted. For scores, include the Meta username or display name shown on the board and, if known, whether you played a test or release build. We use the information you send to locate the data and verify your request. Keep passwords and sign-in codes private.</p>
+      <p><strong>Clear data stored on a headset.</strong> Use that headset’s storage controls to clear Orbital Overkill’s app data. This removes locally saved data for the game, including pending scores and their account identifiers. Repeat on other headsets if needed. Use the in-game or email request above to remove scores that have already reached Meta.</p>
+      <p>We handle verified requests for data within our control. We will explain if Meta needs to handle part of your request, if we cannot verify that it is yours to make, or if the law requires us to retain a record. For your Meta account and Meta’s own records, use Meta’s privacy controls. <a href="https://www.meta.com/legal/privacy-policy/">Meta’s privacy policy</a></p>
+    </section>
+
     <section aria-labelledby="gameplay">
       <h2 id="gameplay">Playing on your headset</h2>
       <p>The game uses your headset and controller positions, button presses, and trigger input to draw the cockpit from your seat, steer your ship, and aim its weapons. The game processes these inputs on the headset. Your equipment and combat state stay in the game session. Biemann Worldworks does not receive a history of your movements or shots.</p>
-    </section>
-
-    <section aria-labelledby="scores">
-      <h2 id="scores">Online scores and your Meta account</h2>
-      <p>When your Quest is online, the game asks Meta for your account’s User Age Group to decide whether to enable online high scores. It uses the answer during the session and does not save it or ask for your date of birth. If Meta identifies a child account or the age group is unavailable, you can play the full single-player game. Online rankings are off, and scores earned in that state are never uploaded.</p>
-      <p>For teen and adult accounts, the game checks whether the account owns the app and reads its numeric, app-specific Meta User ID (User ID). It uses that ID to assign scores to the pilot who earned them, including when more than one account uses the same headset.</p>
-      <p>At <strong>Game Over</strong>, the game automatically sends an eligible pilot’s final score and the wave reached on that run to Meta’s leaderboard. This can happen even if you never open the rankings. Meta keeps the best score for that account on the applicable board. When displaying the leaderboard, the game reads the display name or username from the Meta User Profile on each entry. Other pilots who can view the board can see that name alongside the rank, score, and wave reached. Alpha and beta share a test leaderboard. The release leaderboard is separate.</p>
-      <p>Your headset saves the highest score awaiting upload, the wave reached on that run, and the associated account and leaderboard identifiers. It retries when the service is available and clears that pending entry after the upload succeeds. An entry already on Meta’s leaderboard can remain there after you close or uninstall the game.</p>
     </section>
 
     <section aria-labelledby="sharing">
@@ -47,14 +57,6 @@
     <section aria-labelledby="website">
       <h2 id="website">Visiting this website</h2>
       <p>GitHub Pages hosts the Orbital Overkill website. GitHub logs visitors’ IP addresses for security, including when visitors are signed out. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub’s hosting documentation</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
-    </section>
-
-    <section aria-labelledby="deletion">
-      <h2 id="deletion">Delete your data</h2>
-      <p><strong>Delete your high scores in the game.</strong> If your build offers self-service deletion, open <strong>HI-SCORES</strong> in the hangar, select <strong>Delete Personal Data</strong>, and confirm <strong>Delete My Scores</strong>. The game sends your app-specific Meta User ID and a one-time account verification code to a service hosted by Cloudflare. The service verifies the code with Meta and removes your entries from the test and release leaderboards where they exist. It uses the ID and code to process the request and keeps no separate database of requests or scores. After Meta confirms the deletion, the game clears pending uploads for that account on the headset you are using.</p>
-      <p><strong>To remove a pending score from this headset,</strong> clear Orbital Overkill’s app data using the headset’s storage controls. This removes the local pending score and its account key. Scores already submitted to the online leaderboard require a separate request.</p>
-      <p><strong>To request deletion of a leaderboard entry or support correspondence,</strong> email <a href="mailto:alexbiemannandroidapps@gmail.com?subject=Orbital%20Overkill%20data%20deletion%20request">alexbiemannandroidapps@gmail.com</a> with the subject “Orbital Overkill data deletion request.” For a score, include the Meta username or display name shown on the board and, if you know it, whether you played a test or release build. Please keep passwords and sign-in codes private.</p>
-      <p>Any player, or a parent or guardian acting for a child, can make a request free of charge. We use the details you provide to locate the record and verify the request. We will handle deletion of data within our control and explain if Meta must handle part of your request or if we must retain something by law. Continuing to play after deletion can create a new leaderboard entry. You can manage your Meta account and Meta’s own records through the controls in <a href="https://www.meta.com/legal/privacy-policy/">Meta’s privacy policy</a>.</p>
     </section>
 
     <section aria-labelledby="contact">
